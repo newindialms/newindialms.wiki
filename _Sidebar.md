@@ -5,9 +5,9 @@
    * [Add Second Year Course](https://github.com/newindialms/newindialms/wiki/Add-Second-Year-Course)
    * [Remove Course](https://github.com/newindialms/newindialms/wiki/Remove-Course)
 * [Feedback](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
-   * [Add Feedback](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
-   * [Remove Feedback](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
-   * [Update Feedback](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
+   * [Add Feedback](https://github.com/newindialms/newindialms/wiki/Add-Feedback)
+   * [Remove Feedback](https://github.com/newindialms/newindialms/wiki/Remove-Feedback)
+   * [Update Feedback](https://github.com/newindialms/newindialms/wiki/Update-Feedback)
 
 
 **Faculty**
