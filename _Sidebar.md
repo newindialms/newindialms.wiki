@@ -8,6 +8,7 @@
    * [Add Feedback](https://github.com/newindialms/newindialms/wiki/Add-Feedback)
    * [Remove Feedback](https://github.com/newindialms/newindialms/wiki/Remove-Feedback)
    * [Update Feedback](https://github.com/newindialms/newindialms/wiki/Update-Feedback)
+   * [Screenshot](https://github.com/newindialms/newindialms/wiki/Screenshots)
 
 
 **Faculty**
