@@ -3,7 +3,7 @@ Student Registration is a two-step process. The first step is overtook by the Pr
 ## Role of Program Manager
 1. Program Manager needs to visit the [Thapar Dashboard](https://newindialms.com/thapar_dashboard.html).
 2. He/she needs to select the [Add student to use the app](https://newindialms.com/new_user.php) option being displayed on the page.
-3. Now, he/she can add one or more than students at a time.
+3. Now, he/she can add one or more students at a time.
    * To add a single student, he/she just have to add all the details of the student under the heading "New Student Enrollment".
    * To add more than one student, he/she has to import a CSV/Excel file with all the details. Refer the [sample file](https://docs.google.com/spreadsheets/d/1qj5-wrws3JDrK6_IkVUB40BvD4BBqadLzVbVGP3r7KI/edit#gid=1577408698) for the format of the CSV file.
 4. After uploading the details, it will reflect in the database under the column "first_second_year_student_details". 
