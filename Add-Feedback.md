@@ -1,4 +1,4 @@
-"Adding Feedback" means adding feedback questions for the students to answer. Only the Program Manager can add feedback through the LMS application.
+"Add Feedback" means adding feedback questions for the students to answer. Only the Program Manager can add feedback through the LMS application.
 ## Role of Program Manager
 1. The Program Manager needs to open the NewIndiaLMS app and login on it.
 2. He/She needs to open the "Feedback" option on the opening page of the app.
