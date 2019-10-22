@@ -12,6 +12,7 @@
 
 **Faculty**
 * [Registration](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
+* [Assign Courses?]()
 
 **Student**
 * [Registration](https://github.com/newindialms/newindialms/wiki/Student-Registration)
