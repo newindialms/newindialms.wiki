@@ -1,4 +1,3 @@
-# PROCESS
 Student Registration is a two-step process. The first step is overtook by the Program Manager through Thapar DashBoard and the second step is performed by the student on the LMS application.
 ## Role of Program Manager
 1. Program Manager needs to visit the [Thapar Dashboard](https://newindialms.com/thapar_dashboard.html).
