@@ -1,8 +1,7 @@
 **Program Manager**
 * [Registration?](https://github.com/newindialms/newindialms/wiki/Program-Manager-Registration)
 * Course
-   * [Add First Year Course](https://github.com/newindialms/newindialms/wiki/Add-First-Year-Course)
-   * [Add Second Year Course](https://github.com/newindialms/newindialms/wiki/Add-Second-Year-Course)
+   * [Add Course](https://github.com/newindialms/newindialms/wiki/Add-First-Year-Course)
    * [Remove Course](https://github.com/newindialms/newindialms/wiki/Remove-Course)
 * Feedback
    * [Add Feedback](https://github.com/newindialms/newindialms/wiki/Add-Feedback)
