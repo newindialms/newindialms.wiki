@@ -15,5 +15,3 @@
 
 **Student**
 * [Registration](https://github.com/newindialms/newindialms/wiki/Student-Registration)
-
-**Screenshots**
