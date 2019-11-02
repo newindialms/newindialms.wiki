@@ -13,6 +13,7 @@
 * [Registration](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
 * [Assign Courses](https://github.com/newindialms/newindialms/wiki/Assign-Courses)
 * [Login](https://github.com/newindialms/newindialms/wiki/Faculty-Login)
+* [Request Feedback](https://github.com/newindialms/newindialms/wiki/Request-Feedback)
 * [Course List](https://github.com/newindialms/newindialms/wiki/Course-List)
   * [Attendance](https://github.com/newindialms/newindialms/wiki/Attendance)
     * [Take Attendance](https://github.com/newindialms/newindialms/wiki/Take-Attendance)
