@@ -1,0 +1,1 @@
+Checking Class Schedule
