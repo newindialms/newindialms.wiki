@@ -11,7 +11,20 @@
 
 **Faculty**
 * [Registration](https://github.com/newindialms/newindialms/wiki/Faculty-Registration)
-* [Assign Courses?]()
+* [Assign Courses](https://github.com/newindialms/newindialms/wiki/Assign-Courses)
+* [Login](https://github.com/newindialms/newindialms/wiki/Faculty-Login)
+* [Course List](https://github.com/newindialms/newindialms/wiki/Course-List)
+  * [Attendance](https://github.com/newindialms/newindialms/wiki/Attendance)
+    * [Take Attendance](https://github.com/newindialms/newindialms/wiki/Take-Attendance)
+    * [View Attendance](https://github.com/newindialms/newindialms/wiki/View-Attendance)
+  * [My Feedback](https://github.com/newindialms/newindialms/wiki/My-Feedback)
+    * [Daywise/Raw Data](https://github.com/newindialms/newindialms/wiki/Daywise-Data)
+    * [Average/Median Score](https://github.com/newindialms/newindialms/wiki/Average-Score)
+* [Course Schedule](https://github.com/newindialms/newindialms/wiki/Course-Schedule)
+* [Academic Calendar](https://github.com/newindialms/newindialms/wiki/Academic-Calendar)
+* [Notification](https://github.com/newindialms/newindialms/wiki/Notification)
+* [Logout](https://github.com/newindialms/newindialms/wiki/Faculty-Logout)
+
 
 **Student**
 * [Registration](https://github.com/newindialms/newindialms/wiki/Student-Registration)
