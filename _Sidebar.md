@@ -67,3 +67,11 @@
   * [Details](https://github.com/newindialms/newindialms/wiki/Check-Notification-Details)
 * [Directory](https://github.com/newindialms/newindialms/wiki/Directory)
 * [Logout](https://github.com/newindialms/newindialms/wiki/Student-Logout)
+
+**DashBoard**
+* [Enroll Faculty](https://github.com/newindialms/newindialms/wiki/Enroll-Faculty)
+* [Academic Calendar](https://github.com/newindialms/newindialms/wiki/DashBoard-Academic-Calendar)
+* [Course Schedule - First Year](https://github.com/newindialms/newindialms/wiki/Update-First-Year-Course-Schedule)
+* [Course Schedule - Second Year](https://github.com/newindialms/newindialms/wiki/Update-Second-Year-Course-Schedule)
+* [Add student to use the app](https://github.com/newindialms/newindialms/wiki/Add-Student-to-use-the-App)
+* [Enroll First Year Student](https://github.com/newindialms/newindialms/wiki/Enroll-First-Year-Student)
