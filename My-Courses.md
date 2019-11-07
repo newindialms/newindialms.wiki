@@ -1,1 +1,2 @@
-Check Marks
+"My Courses" is a feature in the student module, where the students can access all the courses which they are currently studying. When someone clicks on "My Courses" option, the following pages opens up.
+Further, click on any of the respective course, which now opens four other options- Class Schedule, Course Details, Notifications and Marks.
