@@ -1,1 +1,1 @@
-Program Manager's Course List
+Course List is a feature in the Program Manager's module, where the Program Manager can access all the courses of First year and Second year with their course code and faculty code.
