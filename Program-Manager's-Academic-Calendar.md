@@ -1,1 +1,1 @@
-Program Manager's Academic Calendar
+Academic Calendar is a feature in the Program Manager's module, where the Program Manager can access the academic calendar for a particular semester. The Program Manager can access this feature by opening the "Calendar" option on the homepage.
