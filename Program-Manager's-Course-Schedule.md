@@ -1,1 +1,1 @@
-Program Manager's Course Schedule 
+Course Schedule is a feature in the Program Manager's module, where the Program Manager can access the schedule of First year and Second year on a particular day.
