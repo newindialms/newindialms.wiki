@@ -1,1 +1,1 @@
-![](https://drive.google.com/open?id=1OpA_M1EzhtbhT4SBJH_JVVEjiHoLhahm)
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Student/Login/Screenshot_20191106-122354_NEWINDIALMS.jpg)
