@@ -1,1 +1,1 @@
-NEW INDIA LMS Home Page
+NewIndiaLMS is an university based android Application project designed to track feedback on daily basis.
