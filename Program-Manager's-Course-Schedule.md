@@ -1,1 +1,1 @@
-Course Schedule is a feature in the Program Manager's module, where the Program Manager can access the schedule of First year and Second year on a particular day.
+Course Schedule is a feature in the Program Manager's module, where the Program Manager can access the schedule for a particular subject of First year or Second year on a particular day.
