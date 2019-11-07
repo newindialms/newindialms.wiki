@@ -1,0 +1,1 @@
+"My Profile" is a feature in the student module, where the students can see their details and can upload/update their profile picture. 
