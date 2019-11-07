@@ -50,7 +50,7 @@
 * [Registration](https://github.com/newindialms/newindialms/wiki/Student-Registration)
 * [Login](https://github.com/newindialms/newindialms/wiki/Student-Login)
 * [Submit Feedback](https://github.com/newindialms/newindialms/wiki/Submit-Feedback)
-* [My Profile](https://github.com/newindialms/newindialms/wiki/Student-Profile)
+* [My Profile](https://github.com/newindialms/newindialms/wiki/My-Profile)
   * [Upload Profile Picture](https://github.com/newindialms/newindialms/wiki/Upload-Profile-Picture)
 * [My Courses](https://github.com/newindialms/newindialms/wiki/My-Courses)
   * [Class Schedule](https://github.com/newindialms/newindialms/wiki/Check-Class-Schedule)
