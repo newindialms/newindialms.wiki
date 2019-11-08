@@ -1,7 +1,7 @@
 # Steps to Login
 1) Open the NewIndiaLMS application on your mobile phone. The following page opens up.
 
-![](https://github.com/newindialms/newindialms/blob/master/m1.jpg)
+![](https://github.com/newindialms/newindialms/blob/master/login_mini.jpg)
 
 2) Click on the login button. The following page opens up.
 
