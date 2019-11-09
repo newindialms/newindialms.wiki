@@ -1,1 +1,1 @@
-Average/Median Score
+Select the particular date you want to see the feedback of, click on "SHOW" and the page will open showing you the feedback.
