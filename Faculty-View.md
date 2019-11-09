@@ -1,1 +1,1 @@
-Faculty View
+"Faculty View" is a feature in the Program Manager's module, where the Program Manager can access the names of the faculty with their employee id, faculty code and specialization. He/she can see all the faculty through "VIEW FACULTY" column. He/she can also remove any faculty through the "REMOVE FACULTY" option. 
