@@ -64,7 +64,6 @@
 * [My Schedule](https://github.com/newindialms/newindialms/wiki/My-Schedule)
 * [Academic Calendar](https://github.com/newindialms/newindialms/wiki/Academic-Calendar)
 * [Notification](https://github.com/newindialms/newindialms/wiki/Notification)
-  * [Details](https://github.com/newindialms/newindialms/wiki/Check-Notification-Details)
 * [Directory](https://github.com/newindialms/newindialms/wiki/Directory)
 * [Logout](https://github.com/newindialms/newindialms/wiki/Student-Logout)
 
