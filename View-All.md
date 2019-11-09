@@ -3,5 +3,6 @@
 1. Open the sidebar option on the homepage of Program Manager's module. 
 2. Click on the "Student View" option.
 3. Now, you can see there are 3 columns- "View All", "Single View" and "Disenroll". 
-4. The first column shows "View All" and it contains all the students enrolled. Now, if you click on the arrow on the extreme right of each page, the following page opens up.
-5. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
+4. The first column shows "View All" and it contains all the students enrolled. 
+5. You can also click on the arrow on the extreme right of each name.
+6. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
