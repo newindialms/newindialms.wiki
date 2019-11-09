@@ -5,6 +5,6 @@
 1. Open the sidebar option on the homepage of Student's module.
 2. Select the "My Attendance" option from the sidebar menu.
 3. It shows all the courses you are enrolled for. Now, select the course you want to see attendance for.
-5. Now, select how you want to see the attendance, either Daywise or Cumulative.
-  1. Daywise
-  2. Cumulative
+4. Now, select how you want to see the attendance, either Daywise or Cumulative.
+   1. Daywise
+   2. Cumulative
