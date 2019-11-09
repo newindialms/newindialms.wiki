@@ -1,1 +1,2 @@
-Daywise/Raw Data
+1. Select the particular date for which you want to see your feedback response and click on "SHOW".
+2. The following page will open up, select the options for which you want to know the feedback accordingly. 
