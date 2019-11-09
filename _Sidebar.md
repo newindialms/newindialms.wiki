@@ -59,8 +59,6 @@
   * [Notifications](https://github.com/newindialms/newindialms/wiki/Check-Notifications)
   * [Marks](https://github.com/newindialms/newindialms/wiki/Check-Marks)
 * [My Attendance](https://github.com/newindialms/newindialms/wiki/My-Attendance)
-  * [Daywise](https://github.com/newindialms/newindialms/wiki/Check-Attendance-Daywise)
-  * [Cumulative](https://github.com/newindialms/newindialms/wiki/Check-Attendance-Cumulative)
 * [My Schedule](https://github.com/newindialms/newindialms/wiki/My-Schedule)
 * [Academic Calendar](https://github.com/newindialms/newindialms/wiki/Academic-Calendar)
 * [Notification](https://github.com/newindialms/newindialms/wiki/Notification)
