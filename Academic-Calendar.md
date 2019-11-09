@@ -1,1 +1,1 @@
-Academic Calendar
+"Academic Calendar" is a feature in student/faculty module, where you can access the Academic Calendar of the current semester. 
