@@ -2,7 +2,7 @@
 # Steps to open First Year Course Schedule
 1. Open the "Course Schedule" feature from the side bar in the Program Manager module.
 
-![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Faculty%20View/Screenshot_20191111-180609_NEWINDIALMS.jpg)
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Faculty%20View/Screenshot_20191111-180611_NEWINDIALMS.jpg)
 
 2. Select the "First Year" option.
 
