@@ -6,3 +6,5 @@ If you move the ball on the bar towards "Fall" and click on "GO TO CALENDAR" but
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Academic%20Calendar/Screenshot_20191111-101534_NEWINDIALMS.jpg)
 
 If you move the ball on the bar towards "Spring" and click on "GO TO CALENDAR" button, it shows the Academic Calendar for Spring semester. 
+
+![](https://github.com/newindialms/newindialms/blob/master/Screenshot_20191112-150400_NEWINDIALMS.jpg)
