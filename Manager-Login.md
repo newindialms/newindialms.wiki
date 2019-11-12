@@ -1,4 +1,4 @@
-# Steps to Login
+## Steps to Login
 1. Click on the login button.
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Student/Login/Screenshot_20191106-122354_NEWINDIALMS.jpg)
