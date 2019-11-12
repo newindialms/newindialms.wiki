@@ -5,7 +5,8 @@
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Screenshot_20191111-101853_NEWINDIALMS.jpg)
 
-3. Select "MBA" from the list of programs. 
+3. Select "MBA" from the list of programs.
+ 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Screenshot_20191111-102018_NEWINDIALMS.jpg)
 
 4. Now, you can easily access the students from any of the four options as shown in the picture below.
