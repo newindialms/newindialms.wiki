@@ -12,6 +12,6 @@
  
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Screenshot_20191111-102018_NEWINDIALMS.jpg)
 
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Screenshot_20191111-102028_NEWINDIALMS.jpg)
 4. Now, you can easily access the students from any of the four options as shown in the picture below.
 
-![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Screenshot_20191111-102028_NEWINDIALMS.jpg)
