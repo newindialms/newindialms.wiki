@@ -1,5 +1,5 @@
 "Courses" is a option in the "Student Picture Book" feature of the Program Manger's module, where the Program Manager can access the name of students who are studying or have studied a particular course. 
-# Steps to access the name of students 
+## Steps to access the name of students 
 1. Open the sidebar from the homepage of the Program Manager's module. 
 2. Select the "Student Picture Book" option from the sidebar.
 3. Select the "Program" option.
