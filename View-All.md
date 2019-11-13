@@ -4,7 +4,11 @@
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Faculty%20View/Screenshot_20191111-180611_NEWINDIALMS.jpg)
 
-2. Now, you can see there are 3 columns- "View All", "Single View" and "Disenroll". The first column shows "View All" and it contains all the students enrolled. You can also click on the arrow on the extreme right of each name. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
+2. Now, you can see there are 3 columns- "View All", "Single View" and "Disenroll". The first column shows "View All" and it contains all the students enrolled. You can also click on the arrow on the extreme right of each name. 
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/Screenshot_20191111-175658_NEWINDIALMS.jpg)
+
+3. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
+
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/View%20All/Screenshot_20191111-175706_NEWINDIALMS.jpg)
 
