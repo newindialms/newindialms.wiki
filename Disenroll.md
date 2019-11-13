@@ -8,10 +8,10 @@
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/Screenshot_20191111-175658_NEWINDIALMS.jpg)
  
-5. It contains all the students enrolled. Now, click on the arrow on the extreme right of each row.
+3. It contains all the students enrolled. Now, click on the arrow on the extreme right of each row.
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/Disenroll/Screenshot_20191111-175930_NEWINDIALMS.jpg)
 
-6. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete option.
+4. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete option.
 
 ![](![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/View%20All/Screenshot_20191111-175706_NEWINDIALMS.jpg))
