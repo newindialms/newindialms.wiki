@@ -8,7 +8,7 @@
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/Screenshot_20191111-175658_NEWINDIALMS.jpg)
 
-3. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
+3. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete option.
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/View%20All/Screenshot_20191111-175706_NEWINDIALMS.jpg)
 
