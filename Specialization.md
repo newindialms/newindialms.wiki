@@ -23,6 +23,7 @@
 7. Click on the "Courses" button to select the particular course under that specialization. 
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Specialization/Screenshot_20191111-103215_NEWINDIALMS.jpg)
+
 8. Then, you will be able to access the name of the students who studied that course.
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20Picture%20Book/Specialization/Screenshot_20191111-103248_NEWINDIALMS.jpg)
