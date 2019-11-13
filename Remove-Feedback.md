@@ -12,8 +12,7 @@
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Feedback%20Module/Update%2C%20remove%20Feedback/Screenshot_20191111-180312_NEWINDIALMS.jpg)
 
-4. Finally, click on the "Delete" button at the bottom of the page.
+4. Finally, click on the "Delete" button at the bottom of the page. The feedback will be removed from in the list.
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Feedback%20Module/Update%2C%20remove%20Feedback/Screenshot_20191111-180316_NEWINDIALMS.jpg)
 
-5. The feedback will be removed from in the list.
