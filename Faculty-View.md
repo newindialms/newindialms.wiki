@@ -1,1 +1,3 @@
 "Faculty View" is a feature in the Program Manager's module, where the Program Manager can access the names of the faculty with their employee id, faculty code and specialization. He/she can see all the faculty through "VIEW FACULTY" column. He/she can also remove any faculty through the "REMOVE FACULTY" option. 
+
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Faculty%20View/Screenshot_20191111-180618_NEWINDIALMS.jpg)
