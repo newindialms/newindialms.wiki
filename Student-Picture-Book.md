@@ -1,5 +1,5 @@
 "Student Picture Book" is a feature in the Program Manager's module, where the Program Manager can see the names of the students on the basis of their "Year of Joining" or "Specialization" or "Courses" or "Core Courses".
-# Steps to open Student Picture Book
+## Steps to open Student Picture Book
 1. Select the "Student Picture Book" option from the sidebar of the Program Manager's module.
 
 ![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Faculty%20View/Screenshot_20191111-180611_NEWINDIALMS.jpg)
