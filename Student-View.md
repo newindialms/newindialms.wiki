@@ -1,1 +1,3 @@
 "Student View" is a feature in the Program Manager's module, where the Program Manager can access the names of the student enrolled. He/she can see all the students enrolled through "VIEW ALL" column and if he/she wants to know the names of the students of a particular specialization, it can be done through "SINGLE VIEW" column. He/she can also disenroll any student through the "DISENROLL" option. 
+
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/Screenshot_20191111-175658_NEWINDIALMS.jpg)
