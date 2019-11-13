@@ -1,8 +1,10 @@
 "View All" is an option in the "Student View" feature of the Program Manager's module, where the Program Manager can see the list of all the students enrolled. 
-# Steps to open "View All" option
-1. Open the sidebar option on the homepage of Program Manager's module. 
-2. Click on the "Student View" option.
-3. Now, you can see there are 3 columns- "View All", "Single View" and "Disenroll". 
-4. The first column shows "View All" and it contains all the students enrolled. 
-5. You can also click on the arrow on the extreme right of each name.
-6. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
+## Steps to open "View All" option
+1. Click on the "Student View" option from the sidebar of the Program Manager's module.
+
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Faculty%20View/Screenshot_20191111-180611_NEWINDIALMS.jpg)
+
+2. Now, you can see there are 3 columns- "View All", "Single View" and "Disenroll". The first column shows "View All" and it contains all the students enrolled. You can also click on the arrow on the extreme right of each name. It shows the student id, name and phone number. You can disenroll the student by clicking on the delete options.
+
+![](https://github.com/newindialms/newindialms/blob/master/LMS/Program%20Manager/Student%20View/Screenshot_20191111-175658_NEWINDIALMS.jpg)
+
